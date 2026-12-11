@@ -9540,3 +9540,42 @@ Details:
     1 / 1029 instance(s) with four release records.
     1 / 1029 instance(s) with five release records.
 
+
+SUMMARY - 2026-11-20 09:56:15 CST
+1030 active instance(s) were checked for major release record issues.
+3 duplicate major release record entries were found.
+
+Details:
+    9 / 1030 instance(s) with zero release records.
+    19 / 1030 instance(s) with one release record.
+    1 / 1030 instance(s) with two release records.
+    999 / 1030 instance(s) with three release records.
+    1 / 1030 instance(s) with four release records.
+    1 / 1030 instance(s) with five release records.
+
+
+SUMMARY - 2026-11-24 14:03:11 CST
+1030 active instance(s) were checked for major release record issues.
+3 duplicate major release record entries were found.
+
+Details:
+    10 / 1030 instance(s) with zero release records.
+    20 / 1030 instance(s) with one release record.
+    1 / 1030 instance(s) with two release records.
+    997 / 1030 instance(s) with three release records.
+    1 / 1030 instance(s) with four release records.
+    1 / 1030 instance(s) with five release records.
+
+
+SUMMARY - 2026-12-11 13:07:05 CST
+1029 active instance(s) were checked for major release record issues.
+3 duplicate major release record entries were found.
+
+Details:
+    10 / 1029 instance(s) with zero release records.
+    20 / 1029 instance(s) with one release record.
+    1 / 1029 instance(s) with two release records.
+    994 / 1029 instance(s) with three release records.
+    3 / 1029 instance(s) with four release records.
+    1 / 1029 instance(s) with five release records.
+
